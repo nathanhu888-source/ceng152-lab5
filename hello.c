@@ -1,6 +1,5 @@
 #include <stdio.h>
-
-int main() 
+int main()
 {
     printf("Hello from CENG 152!\n");
 
